@@ -6,7 +6,7 @@ public class ConnectToServer : MonoBehaviourPunCallbacks
 {
     void Start()
     {
-        PhotonNetwork.ConnectToRegion("asia"); // Philippines usually routes to Asia server
+        PhotonNetwork.ConnectToRegion("asia"); 
     }
 
     void Update()

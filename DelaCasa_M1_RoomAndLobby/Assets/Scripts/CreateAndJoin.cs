@@ -7,15 +7,14 @@ using UnityEngine.UI;
 
 public class CreateAndJoin : MonoBehaviourPunCallbacks
 {
-    public TMP_InputField CreateInput; // for room name
-    public TMP_InputField JoinInput;   // for nickname
+    public TMP_InputField CreateInput; 
+    public TMP_InputField JoinInput;   
     public Button CreateButton;
     public Button JoinButton;
-    public TMP_Text StatusText;        // NEW
+    public TMP_Text StatusText;        
 
     private void Start()
     {
-        // Disable buttons until Photon is ready
         CreateButton.interactable = false;
         JoinButton.interactable = false;
 

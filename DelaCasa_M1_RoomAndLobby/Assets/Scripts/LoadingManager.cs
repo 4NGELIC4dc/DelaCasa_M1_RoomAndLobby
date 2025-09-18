@@ -11,7 +11,7 @@ public class LoadingManager : MonoBehaviour
 
     System.Collections.IEnumerator GoToGameplay()
     {
-        yield return new WaitForSeconds(2f); // show loading for 2 sec
+        yield return new WaitForSeconds(2f); 
         if (PhotonNetwork.InRoom)
         {
             SceneManager.LoadScene("Gameplay");
